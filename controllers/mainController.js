@@ -1,3 +1,3 @@
 app.controller('MainController', function($scope) {
-    $scope.mensaje = "Hola desde AngularJS (rama de prueba)";
+    $scope.mensaje = "Hola Prueba (rama de prueba)";
 });
